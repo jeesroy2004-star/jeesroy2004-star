@@ -19,4 +19,4 @@ I'm interested in financial analysis, corporate finance, financial modelling, va
 Financial Analysis | Corporate Finance | Investment Banking | Equity Research
 
 ### Connect
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: www.linkedin.com/in/jisu-roy-a8a65432b
