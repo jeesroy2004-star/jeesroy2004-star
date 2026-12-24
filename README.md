@@ -13,10 +13,7 @@ I'm interested in financial analysis, corporate finance, financial modelling, va
 - Python – Financial Data Analysis
 - Financial Reporting and Valuation
 
-### Projects
-- Financial Statement Analysis and Valuation
-- Banking Financial Analytics Dashboard
-- Equity Research Report
+
 
 ### Professional Interests
 Financial Analysis | Corporate Finance | Investment Banking | Equity Research
