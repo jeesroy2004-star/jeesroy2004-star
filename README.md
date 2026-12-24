@@ -1,16 +1,25 @@
-## Hi there 👋
+ 
 
-<!--
-**jeesroy2004-star/jeesroy2004-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Jisu Roy
 
-Here are some ideas to get you started:
+**ACCA Student | B.Com Finance Graduate | Aspiring Financial Analyst**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in financial analysis, corporate finance, financial modelling, valuation and data analytics.
+
+### Skills I'm Developing
+- Microsoft Excel – Financial Modelling and Analysis
+- SQL – Financial Data Analysis
+- Power BI – Business Intelligence and Dashboards
+- Python – Financial Data Analysis
+- Financial Reporting and Valuation
+
+### Projects
+- Financial Statement Analysis and Valuation
+- Banking Financial Analytics Dashboard
+- Equity Research Report
+
+### Professional Interests
+Financial Analysis | Corporate Finance | Investment Banking | Equity Research
+
+### Connect
+- LinkedIn: [Your LinkedIn URL]
